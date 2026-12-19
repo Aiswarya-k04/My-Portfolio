@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aiswarya K — Computer Science and Engineering student, aspiring software developer.">
+  <title>Aiswarya K | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--wine:#4b191d;--wine2:#682a35;--cream:#faf7f1;--paper:#f1ebe3;--ink:#302629;--muted:#786d6d;--line:rgba(250,247,241,.28)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,88%);margin:auto}
+    .hero{min-height:94vh;background:var(--wine);color:var(--cream);position:relative;overflow:hidden;display:flex;align-items:center}
+    .hero:before,.hero:after{content:"";position:absolute;width:520px;height:760px;border:1px solid rgba(255,255,255,.07);border-radius:48%;transform:rotate(-28deg);pointer-events:none}
+    .hero:before{left:-240px;top:-180px}.hero:after{right:-300px;bottom:-340px}
+    .hero-inner{width:min(900px,88%);margin:auto;text-align:center;position:relative;z-index:1;padding:70px 0}
+    .topline{height:1px;background:var(--line);max-width:520px;margin:0 auto 24px}
+    .nav{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+    .nav a{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid rgba(250,247,241,.42);border-radius:30px;padding:7px 16px;transition:.25s}
+    .nav a:hover{background:var(--cream);color:var(--wine)}
+    .portrait{width:142px;height:142px;object-fit:cover;border-radius:50%;border:3px solid rgba(250,247,241,.7);filter:grayscale(100%);margin:0 auto 22px;display:block}
+    .eyebrow{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:#d8bfc0}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600}
+    h1{font-size:clamp(2.5rem,7vw,5.4rem);letter-spacing:.075em;line-height:1.08;margin:12px 0}
+    .hero p{max-width:590px;margin:18px auto 25px;color:#e8dada;font-size:1rem}
+    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    .button{display:inline-block;border:1px solid #d8bfc0;padding:11px 22px;border-radius:30px;font-size:.75rem;letter-spacing:.08em;transition:.25s}
+    .button.primary{background:var(--cream);color:var(--wine);border-color:var(--cream)}.button:hover{transform:translateY(-2px)}
+    .social{margin-top:30px;font-size:.8rem;color:#e8dada}.social a{margin:0 9px;border-bottom:1px solid #b58e94}
+    section{padding:92px 0}.section-kicker{font-size:.67rem;letter-spacing:.25em;text-transform:uppercase;color:var(--wine2);font-weight:700}
+    h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:8px 0 24px;color:var(--wine)}
+    .intro{max-width:760px;font-size:1.08rem;color:#5f5556}
+    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:start}
+    .fact-card{background:var(--paper);padding:27px;border-left:3px solid var(--wine2)}
+    .fact-card strong{display:block;color:var(--wine);font-family:"Playfair Display",serif;font-size:1.2rem;margin-bottom:5px}
+    .fact-card p{margin:0 0 18px;color:var(--muted);font-size:.9rem}.fact-card p:last-child{margin-bottom:0}
+    .soft{background:#f2ece5}
+    .timeline{border-left:1px solid #cdb9b7;margin-left:7px;padding-left:28px}
+    .timeline-item{position:relative;margin:0 0 28px}.timeline-item:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--wine2);left:-34px;top:8px}
+    .timeline h3{font-size:1.25rem;color:var(--wine);margin:0}.timeline .meta{font-size:.78rem;color:var(--muted);margin:4px 0 8px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .skill{background:var(--cream);border:1px solid #e5dcd4;padding:22px}.skill h3{font-size:1.1rem;color:var(--wine);margin:0 0 9px}.skill p{font-size:.88rem;color:var(--muted);margin:0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .project{padding:28px;background:var(--cream);border:1px solid #e5dcd4;position:relative}
+    .project .number{font-size:.7rem;letter-spacing:.18em;color:var(--wine2)}.project h3{font-size:1.45rem;color:var(--wine);line-height:1.25;margin:12px 0}
+    .project p{font-size:.9rem;color:var(--muted)}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:18px}.tags span{font-size:.68rem;padding:5px 10px;border-radius:20px;background:var(--paper);color:var(--wine2)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:45px}.plain-list{padding:0;list-style:none}.plain-list li{padding:13px 0;border-bottom:1px solid #e3d9d1;color:#5f5556}.plain-list strong{color:var(--wine)}
+    .contact{background:var(--wine);color:var(--cream);text-align:center}.contact h2{color:var(--cream)}.contact p{color:#e8dada;max-width:580px;margin:0 auto 24px}
+    .contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.contact .button{border-color:#c8a8ad}
+    .email-visible{margin:22px auto 0!important;font-size:.86rem!important;color:#e8dada!important}
+    .email-visible a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
+    footer{background:#391316;color:#cdb9b7;text-align:center;padding:18px;font-size:.75rem;letter-spacing:.06em}
+    @media(max-width:700px){.hero{min-height:90vh}.about-grid,.two-col{grid-template-columns:1fr;gap:28px}.skill-grid{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}section{padding:68px 0}.hero-inner{padding:55px 0}}
+    @media(max-width:430px){.skill-grid{grid-template-columns:1fr}.nav{gap:7px}.nav a{padding:7px 11px;font-size:.58rem}}
+  </style>
+</head>
+<body>
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div class="topline"></div>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <img class="portrait" src="assets/profile.jpg" alt="Portrait of Aiswarya K">
+    <div class="eyebrow">Computer Science and Engineering</div>
+    <h1>AISWARYA K</h1>
+    <p>Curious about technology. Building thoughtful solutions with Python, web development and emerging technologies.</p>
+    <div class="hero-actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="#contact">Get in touch</a></div>
+    <div class="social"><a href="https://www.linkedin.com/in/aiswarya-k-169488394" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/Aiswarya-k04" target="_blank" rel="noreferrer">GitHub</a><a href="mailto:aiswaryaprashanth2004@gmail.com">Email</a></div>
+    <div class="topline" style="margin:30px auto 0"></div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap about-grid">
+    <div><div class="section-kicker">01 / A little about me</div><h2>Learning, creating<br>and growing.</h2>
+      <p class="intro">I’m Aiswarya, a final-year B.Tech Computer Science and Engineering student at the College of Engineering, Trikaripur. I enjoy turning ideas into useful digital experiences and exploring how technology can solve real-world problems.</p>
+      <p class="intro">My experience includes building a full-stack hostel management application and working on a Hyperledger-based blockchain project. I have also gained practical exposure to Artificial Intelligence and Machine Learning.</p>
+    </div>
+    <aside class="fact-card"><strong>Currently focused on</strong><p>Software development, Python, web technologies and practical problem-solving.</p><strong>Looking for</strong><p>Entry-level opportunities in software development, Python development or software testing.</p><strong>Based in</strong><p>Kerala, India</p></aside>
+  </div>
+</section>
+
+<section class="soft" id="education">
+  <div class="wrap"><div class="section-kicker">02 / Academic journey</div><h2>Education</h2>
+    <div class="timeline">
+      <div class="timeline-item"><h3>Bachelor of Technology — Computer Science and Engineering</h3><div class="meta">College of Engineering, Trikaripur · 2023–2027</div><p>Currently in the 7th semester.</p></div>
+      <div class="timeline-item"><h3>Higher Secondary Education</h3><div class="meta">Chovva Higher Secondary School</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap"><div class="section-kicker">03 / What I work with</div><h2>Skills and tools</h2>
+    <div class="skill-grid">
+      <article class="skill"><h3>Programming</h3><p>Python · Java · C · C++</p></article>
+      <article class="skill"><h3>Web development</h3><p>HTML · CSS · Flask · React fundamentals</p></article>
+      <article class="skill"><h3>Databases</h3><p>MySQL · SQL · Relational database design</p></article>
+      <article class="skill"><h3>Technologies</h3><p>Hyperledger Blockchain · AI · Machine Learning · Data Analytics</p></article>
+      <article class="skill"><h3>Tools</h3><p>Visual Studio Code · GitHub</p></article>
+      <article class="skill"><h3>Professional</h3><p>Leadership · Event coordination · Communication · Adaptability</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="projects">
+  <div class="wrap"><div class="section-kicker">04 / Selected work</div><h2>Projects</h2>
+    <div class="projects">
+      <article class="project"><div class="number">PROJECT 01 · FINAL-YEAR PROJECT</div><h3>Peer-to-Peer Energy Trading for Electromobility</h3><p>Designed a Hyperledger-based blockchain system for peer-to-peer energy trading, enabling decentralized energy transactions between participants.</p><div class="tags"><span>Hyperledger</span><span>Blockchain</span><span>Electromobility</span></div></article>
+      <article class="project"><div class="number">PROJECT 02 · MINI PROJECT</div><h3>Hostel Management System</h3><p>Developed a web-based application to digitize seven core operations, including student and staff records, room allocation, fees, attendance, complaints, inventory and visitor logs. Designed a relational MySQL database to centralize records.</p><div class="tags"><span>Python</span><span>Flask</span><span>MySQL</span><span>HTML and CSS</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap two-col">
+    <div><div class="section-kicker">05 / Experience</div><h2>Internship</h2>
+      <h3 style="color:var(--wine);margin-bottom:4px">AI and Machine Learning Intern</h3><div class="meta">Acadeno Technologies Pvt. Ltd. · June 2026</div>
+      <p>Completed a 10-day intensive internship with hands-on exposure to machine learning concepts, model development and applied AI workflows.</p>
+    </div>
+    <div><div class="section-kicker">06 / Beyond the classroom</div><h2>Leadership</h2>
+      <h3 style="color:var(--wine);margin-bottom:4px">Joint Convener, Event Committee</h3><div class="meta">INQUA 2025 · College Technical Fest</div>
+      <p>Coordinated event planning and execution with the student committee for the college technical fest.</p>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="certifications">
+  <div class="wrap"><div class="section-kicker">07 / Learning milestones</div><h2>Certifications and activities</h2>
+    <ul class="plain-list">
+      <li><strong>Data Analytics Job Simulation</strong> — Deloitte via Forage · November 2026</li>
+      <li><strong>React Fundamentals Workshop</strong> — ICT Academy of Kerala · December 2025</li>
+      <li><strong>INIZIO 9.0</strong> — IEEE Student Branch, College of Engineering Trikaripur · October 2023</li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap"><div class="section-kicker" style="color:#d8bfc0">08 / Let’s connect</div><h2>Have an opportunity<br>or an idea to share?</h2>
+    <p>I’d be happy to connect, learn and explore opportunities in software development and technology.</p>
+    <div class="contact-links"><a class="button primary" href="mailto:aiswaryaprashanth2004@gmail.com">Email me</a><a class="button" href="https://www.linkedin.com/in/aiswarya-k-169488394" target="_blank" rel="noreferrer">LinkedIn</a><a class="button" href="https://github.com/Aiswarya-k04" target="_blank" rel="noreferrer">GitHub</a></div>
+    <p class="email-visible">Email: <a href="mailto:aiswaryaprashanth2004@gmail.com">aiswaryaprashanth2004@gmail.com</a></p>
+  </div>
+</section>
+</main>
+<footer>© 2026 Aiswarya K · Designed with care in maroon &amp; ivory</footer>
+</body>
+</html>
